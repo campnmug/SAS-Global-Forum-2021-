@@ -1,0 +1,271 @@
+                         Verify you entered the data correctly by matching proc means results.                         1
+                                                                                  06:05 Tuesday, December 15, 2026
+                      The correct mean of Y is 28.8900 and the standard deviation of Y is 12.9719
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : Y
+
+                                                      Mean         Std Dev
+                                              ----------------------------
+                                                   28.8900         12.9719
+                                              ----------------------------
+
+
+                                        Regression Specifications - full sample                                        2
+                                                                                  06:05 Tuesday, December 15, 2026
+                                                Full Sample, T=1,..., 14
+
+                                                   The REG Procedure
+                                                     Model: model_1                                                     
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  2131.62683  2131.62683    457.63    <.0001
+                         Error                  12    55.89557     4.65796                    
+                         Corrected Total        13  2187.52240                                
+
+                               Root MSE             2.15823    R-Square            0.9744
+                               Dependent Mean      28.89000    Adj R-Sq            0.9723
+                               Coeff Var            7.47051
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    5.93242   1.21836      4.87    0.0004
+                              T                 1    3.06101   0.14309     21.39    <.0001
+
+
+                                        Regression Specifications - full sample                                        3
+                                                                                  06:05 Tuesday, December 15, 2026
+                                                Full Sample, T=1,..., 14
+
+                                                   The REG Procedure
+                                                     Model: model_2                                                     
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   2  2180.52294  1090.26147   1713.40    <.0001
+                         Error                  11     6.99946     0.63631                    
+                         Corrected Total        13  2187.52240                                
+
+                               Root MSE             0.79769    R-Square            0.9968
+                               Dependent Mean      28.89000    Adj R-Sq            0.9962
+                               Coeff Var            2.76114
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1   11.11566   0.74324     14.96    <.0001
+                              T                 1    1.11730   0.22795      4.90    0.0005
+                              TSQ               1    0.12958   0.01478      8.77    <.0001
+
+
+                                        Regression Specifications - full sample                                        4
+                                                                                  06:05 Tuesday, December 15, 2026
+                                                Full Sample, T=1,..., 14
+
+                                                   The REG Procedure
+                                                     Model: model_3                                                     
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   2  2132.25427  1066.12714    212.19    <.0001
+                         Error                  11    55.26813     5.02438                    
+                         Corrected Total        13  2187.52240                                
+
+                               Root MSE             2.24151    R-Square            0.9747
+                               Dependent Mean      28.89000    Adj R-Sq            0.9701
+                               Coeff Var            7.75878
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    6.19500   1.46741      4.22    0.0014
+                              T                 1    2.96911   0.29953      9.91    <.0001
+                              D                 1    0.85339   2.41493      0.35    0.7305
+
+
+                                        Regression Specifications - full sample                                        5
+                                                                                  06:05 Tuesday, December 15, 2026
+                                                Full Sample, T=1,..., 14
+
+                                                   The REG Procedure
+                                                    Model: model_3A                                                     
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3  2181.15038  727.05013   1141.00    <.0001
+                          Error                  10     6.37202    0.63720                    
+                          Corrected Total        13  2187.52240                               
+
+                               Root MSE             0.79825    R-Square            0.9971
+                               Dependent Mean      28.89000    Adj R-Sq            0.9962
+                               Coeff Var            2.76306
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1   11.37824   0.78943     14.41    <.0001
+                              T                 1    1.02539   0.24620      4.16    0.0019
+                              TSQ               1    0.12958   0.01479      8.76    <.0001
+                              D                 1    0.85339   0.86001      0.99    0.3444
+
+
+                                        Regression Specifications - full sample                                        6
+                                                                                  06:05 Tuesday, December 15, 2026
+                                                Full Sample, T=1,..., 14
+
+                                                   The REG Procedure
+                                                     Model: Model_3                                                     
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   2  2132.25427  1066.12714    212.19    <.0001
+                         Error                  11    55.26813     5.02438                    
+                         Corrected Total        13  2187.52240                                
+
+                               Root MSE             2.24151    R-Square            0.9747
+                               Dependent Mean      28.89000    Adj R-Sq            0.9701
+                               Coeff Var            7.75878
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    6.19500   1.46741      4.22    0.0014
+                              T                 1    2.96911   0.29953      9.91    <.0001
+                              D                 1    0.85339   2.41493      0.35    0.7305
+
+                                 Test Test_3: F Value = 0.1249, Num DF = 1, Den DF = 11   
+
+                              Source                   DF  Mean Square   F Value    Pr > F
+                              -----------------  --------  -----------  --------  --------
+                              Linear Hypothesis         1      0.62744      0.12    0.7305
+
+
+                                        Regression Specifications - full sample                                        7
+                                                                                  06:05 Tuesday, December 15, 2026
+                                                Full Sample, T=1,..., 14
+
+                                                   The REG Procedure
+                                                    Model: Model_3A                                                     
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3  2181.15038  727.05013   1141.00    <.0001
+                          Error                  10     6.37202    0.63720                    
+                          Corrected Total        13  2187.52240                               
+
+                               Root MSE             0.79825    R-Square            0.9971
+                               Dependent Mean      28.89000    Adj R-Sq            0.9962
+                               Coeff Var            2.76306
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1   11.37824   0.78943     14.41    <.0001
+                              T                 1    1.02539   0.24620      4.16    0.0019
+                              TSQ               1    0.12958   0.01479      8.76    <.0001
+                              D                 1    0.85339   0.86001      0.99    0.3444
+
+                                Test Test_3A: F Value = 0.9847, Num DF = 1, Den DF = 10   
+
+                              Source                   DF  Mean Square   F Value    Pr > F
+                              -----------------  --------  -----------  --------  --------
+                              Linear Hypothesis         1      0.62744      0.98    0.3444
+
+
+                                        Regression Specifications - full sample                                        8
+                                                                                  06:05 Tuesday, December 15, 2026
+                                                Full Sample, T=1,..., 14
+
+                                                   The REG Procedure
+                                                     Model: model_4                                                     
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3  2183.30858  727.76953   1727.10    <.0001
+                          Error                  10     4.21383    0.42138                    
+                          Corrected Total        13  2187.52240                               
+
+                               Root MSE             0.64914    R-Square            0.9981
+                               Dependent Mean      28.89000    Adj R-Sq            0.9975
+                               Coeff Var            2.24694
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1   10.01429   0.54862     18.25    <.0001
+                              T                 1    2.01429   0.12268     16.42    <.0001
+                              D                 1  -13.46893   1.47721     -9.12    <.0001
+                              DT                1    1.90964   0.17349     11.01    <.0001
+
+                                Test test_4: F Value = 61.3240, Num DF = 2, Den DF = 10   
+
+                              Source                   DF  Mean Square   F Value    Pr > F
+                              -----------------  --------  -----------  --------  --------
+                              Linear Hypothesis         2     25.84087     61.32    <.0001
+

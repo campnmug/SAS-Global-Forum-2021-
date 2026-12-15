@@ -1,0 +1,149 @@
+                         Verify you entered the data correctly by matching proc means results.                         1
+                                                                                  06:06 Tuesday, December 15, 2026
+                      The correct mean of Y is 28.8900 and the standard deviation of Y is 12.9719
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : Y
+
+                                                      Mean         Std Dev
+                                              ----------------------------
+                                                   28.8900         12.9719
+                                              ----------------------------
+
+
+                                SAS/ETS Proc Autoreg, Ramsey specification tests (RESET)                               2
+                                                                                  06:06 Tuesday, December 15, 2026
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   Y
+
+                    Ordinary Least Squares Estimates
+
+          SSE                 55.8955675    DFE                                       12
+          MSE                    4.65796    Root MSE                             2.15823
+          SBC                 64.3903821    AIC                               63.1122675
+          MAE                 1.68857143    AICC                              64.2031766
+          MAPE                7.41991795    HQC                               62.9939546
+          Durbin-Watson           0.4383    Total R-Square                        0.9744
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1       5.9324       1.2184     4.87     0.0004
+          T                1       3.0610       0.1431    21.39     <.0001
+
+                 Ramsey's RESET Test
+
+          Power         RESET    Pr > F
+          ------------------------------
+              2       76.8427    <.0001
+              3       37.6386    <.0001
+              4       30.8205    <.0001
+
+
+                                SAS/ETS Proc Autoreg, Ramsey specification tests (RESET)                               3
+                                                                                  06:06 Tuesday, December 15, 2026
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   Y
+
+                    Ordinary Least Squares Estimates
+
+          SSE                 6.99945635    DFE                                       11
+          MSE                    0.63631    Root MSE                             0.79769
+          SBC                  37.942303    AIC                               36.0251311
+          MAE                 0.56442229    AICC                              38.4251311
+          MAPE                2.12100642    HQC                               35.8476617
+          Durbin-Watson           2.0745    Total R-Square                        0.9968
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1      11.1157       0.7432    14.96     <.0001
+          T                1       1.1173       0.2280     4.90     0.0005
+          TSQ              1       0.1296       0.0148     8.77     <.0001
+
+                 Ramsey's RESET Test
+
+          Power         RESET    Pr > F
+          ------------------------------
+              2        0.8878    0.3683
+              3        1.7046    0.2356
+              4        1.2408    0.3572
+
+
+                                SAS/ETS Proc Autoreg, Ramsey specification tests (RESET)                               4
+                                                                                  06:06 Tuesday, December 15, 2026
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   Y
+
+                    Ordinary Least Squares Estimates
+
+          SSE                 55.2681268    DFE                                       11
+          MSE                    5.02438    Root MSE                             2.24151
+          SBC                 66.8713975    AIC                               64.9542255
+          MAE                 1.68857143    AICC                              67.3542255
+          MAPE                7.22227224    HQC                               64.7767562
+          Durbin-Watson           0.4577    Total R-Square                        0.9747
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1       6.1950       1.4674     4.22     0.0014
+          T                1       2.9691       0.2995     9.91     <.0001
+          D                1       0.8534       2.4149     0.35     0.7305
+
+                 Ramsey's RESET Test
+
+          Power         RESET    Pr > F
+          ------------------------------
+              2       79.3697    <.0001
+              3       35.9250    <.0001
+              4       28.9662    0.0001
+
+
+                                SAS/ETS Proc Autoreg, Ramsey specification tests (RESET)                               5
+                                                                                  06:06 Tuesday, December 15, 2026
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   Y
+
+                    Ordinary Least Squares Estimates
+
+          SSE                   4.213825    DFE                                       10
+          MSE                    0.42138    Root MSE                             0.64914
+          SBC                 33.4768966    AIC                               30.9206673
+          MAE                 0.46397959    AICC                              35.3651118
+          MAPE                1.83867462    HQC                               30.6840416
+          Durbin-Watson           3.2928    Total R-Square                        0.9981
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1      10.0143       0.5486    18.25     <.0001
+          T                1       2.0143       0.1227    16.42     <.0001
+          D                1     -13.4689       1.4772    -9.12     <.0001
+          DT               1       1.9096       0.1735    11.01     <.0001
+
+                 Ramsey's RESET Test
+
+          Power         RESET    Pr > F
+          ------------------------------
+              2        0.0212    0.8874
+              3        0.0498    0.9517
+              4        0.0477    0.9850
+

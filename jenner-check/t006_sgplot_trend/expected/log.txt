@@ -1,0 +1,118 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3
+4          /* modified for SASGF 2021 paper
+5          Title of Paper is Paper 1184-2021
+6          Haste Makes Waste: Don't Ruin Your Reputation with Hasty Regression
+7          */
+8
+9          /* assign dir directory for ods output  */
+10         %let dir= ;
+11
+12         /* Original Code for SCSUG 2019 paper
+13         Title of paper is
+14         DO YOU KNOW WHEN YOUR DATA IS LYING TO YOU?
+15         THE HOW OF REGRESSION ANALYSIS WITH QUANTITATIVE AND QUALITATIVE VARIABLES
+16         Invited paper by Kirk Paul Lafler for SCSUG.
+17         */
+18
+19         /*Code blocks from version 3 of the paper, May 20, 2021 */
+20
+21         /* Page 8 */
+22         Data Y;
+23         	/* read Y variable. The @@ allows reading multiple data from the same line */
+24         	input Y @@;
+25         	datalines;
+28         ;
+29         run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.Y has 14 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+30
+31         Proc means data=Y mean std maxdec=4;
+32         	Title1 'Verify you entered the data correctly by matching proc means results. ';
+33         	Title2 'The correct mean of Y is 28.8900 and the standard deviation of Y is 12.9719'; run; title1;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34
+35
+36         Data work.trdata;
+37         	/* 	Problem articulation: Explain the trend in variable Y.						*/
+38         	/* 		H0: An intervention that begins in T=8 has no effect on the trend line 	*/
+39         	/* 		H1: An intervention at T=8 changes the trend line 						*/
+40         	/*  Alternative problem: 														*/
+41         	/*		The actual equation is simply nonlinear in variables such as y = T TSQ	*/
+42         	set Y;
+43         	T=_N_; 					/* 1. Create time variable T. */
+44         	TSQ = T*T;				/* 2. Create time-squared value. */
+45         	D=0; if T>=8 then D=1;	/* 3. Create binary variable for the intervention. */
+46         	DT = D*T;				/* 4. Create interaction of D and T. */
+47         run;
+
+NOTE: There were 14 observations read from the data set WORK.Y.
+NOTE: The data set WORK.TRDATA has 14 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+48         %let xref = %str(xaxis values=(1 to 14 by 1); refline 7.5 / axis=x label="<-- Policy change" labelloc=inside labelpos=min ;);
+49         ods graphics on / noborder width=5in;
+NOTE: ODS Graphics is ON (width=5in, format=SVG).
+50         %let xref = %str(xaxis values=(1 to 14 by 1); refline 7.5 /
+51         	 axis=x label="<-- Policy change" labelloc=inside labelpos=min ;);
+52
+53         title1 'Model 1: Y follows a Linear Trend.';
+54         title2 'PROC SGPLOT with REG Statement.';
+55         PROC SGPLOT data=trdata ;
+56         	reg x=T y=Y / CLM CLI ;
+57         	&xref;
+58         	run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.19 seconds
+      cpu time            0.17 seconds
+      
+
+59
+60         /* Page 18 */
+61
+62         title1 'Model 2: Y follows a Quadratic Trend.';
+63         title2 'PROC SGPLOT with REG Statement.';
+64         PROC SGPLOT data=trdata ;
+65         	reg x=T y=Y / degree=2 CLM CLI ;
+66         	&xref;
+67         	run;
+NOTE: Listing image output written to ./ods_output/sgplot1.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.14 seconds
+      cpu time            0.14 seconds
+      
+
+68         /* Page 21 */
+69
+70         title1 'Model 4: Structural Break with Linear Trend by Group=D';
+71         title2 'Separate linear regressions before and after policy change';
+72         PROC SGPLOT data=trdata;
+73         	reg x=T y=Y / CLM CLI CLMTRANSPARENCY=.5;
+74         	reg x=T y=Y / CLM CLI CLMTRANSPARENCY=.25 group=D
+75         				  markerattrs=(symbol=circlefilled color=black size=10px) ;
+76         	&xref;
+77         run;
+NOTE: Listing image output written to ./ods_output/sgplot2.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.16 seconds
+      cpu time            0.16 seconds
+      
+
+78         ods graphics off;
+NOTE: ODS Graphics is OFF.

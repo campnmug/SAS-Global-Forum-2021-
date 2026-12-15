@@ -1,0 +1,587 @@
+                         Verify you entered the data correctly by matching proc means results.                         1
+                                                                                  06:06 Tuesday, December 15, 2026
+                      The correct mean of Y is 28.8900 and the standard deviation of Y is 12.9719
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : Y
+
+                                                      Mean         Std Dev
+                                              ----------------------------
+                                                   28.8900         12.9719
+                                              ----------------------------
+
+
+                                                  Automatic Selection             06:06 Tuesday, December 15, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                          Adjusted R-Square Selection Method                      
+
+                     Model Index  Number in Model  Adjusted R-Square  R-Square  Variables in Model
+                     -----------  ---------------  -----------------  --------  ------------------
+                               1                3             0.9975    0.9981  T D DT            
+                               2                4             0.9973    0.9981  T TSQ D DT        
+                               3                3             0.9964    0.9972  T TSQ DT          
+                               4                2             0.9962    0.9968  T TSQ             
+                               5                3             0.9962    0.9971  T TSQ D           
+                               6                3             0.9925    0.9943  TSQ D DT          
+                               7                2             0.9906    0.9920  TSQ D             
+                               8                2             0.9892    0.9909  TSQ DT            
+                               9                1             0.9890    0.9898  TSQ               
+                              10                2             0.9788    0.9821  T DT              
+                              11                1             0.9723    0.9744  T                 
+                              12                2             0.9701    0.9747  T D               
+                              13                2             0.9363    0.9461  D DT              
+                              14                1             0.8918    0.9002  DT                
+                              15                1             0.7281    0.7491  D                 
+
+
+                                                  Automatic Selection             06:06 Tuesday, December 15, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL2                                                      
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                               Stepwise Selection: Step 1
+                               Variable TSQ Entered: R-Square = 0.9898 and C(p) = 38.2333
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  2165.23618  2165.23618   1165.87    <.0001
+                         Error                  12    22.28622     1.85718                    
+                         Corrected Total        13  2187.52240                                
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            14.38579         0.55955  1227.55839    660.98    <.0001
+                     TSQ                   0.20006         0.00586  2165.23618   1165.87    <.0001
+
+                                            Bounds on condition number: 1, 1
+
+
+                                               Stepwise Selection: Step 2
+                                Variable T Entered: R-Square = 0.9968 and C(p) = 7.1487
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   2  2180.52294  1090.26147   1713.40    <.0001
+                         Error                  11     6.99946     0.63631                    
+                         Corrected Total        13  2187.52240                                
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            11.11566         0.74324   142.32617    223.67    <.0001
+                     T                     1.11730         0.22795    15.28676     24.02    0.0005
+                     TSQ                   0.12958         0.01478    48.89611     76.84    <.0001
+
+                                       Bounds on condition number: 18.578, 74.312
+
+
+                          All variables left in the model are significant at the 0.1500 level.
+
+
+                     No other variable met the 0.1500 significance level for entry into the model.
+
+
+                                               Summary of Stepwise Selection                                                
+
+    Step  Variable Entered  Variable Removed  Number Vars In  Partial R-Square  Model R-Square      C(p)   F Value    Pr > F
+--------  ----------------  ----------------  --------------  ----------------  --------------  --------  --------  --------
+       1  TSQ                                              1            0.9898          0.9898   38.2333   1165.87    <.0001
+       2  T                                                2            0.0070          0.9968    7.1487     24.02    0.0005
+
+
+                                                  Automatic Selection             06:06 Tuesday, December 15, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL3                                                      
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                               Forward Selection: Step 1
+                               Variable TSQ Entered: R-Square = 0.9898 and C(p) = 38.2333
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  2165.23618  2165.23618   1165.87    <.0001
+                         Error                  12    22.28622     1.85718                    
+                         Corrected Total        13  2187.52240                                
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            14.38579         0.55955  1227.55839    660.98    <.0001
+                     TSQ                   0.20006         0.00586  2165.23618   1165.87    <.0001
+
+                                            Bounds on condition number: 1, 1
+
+
+                                               Forward Selection: Step 2
+                                Variable T Entered: R-Square = 0.9968 and C(p) = 7.1487
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   2  2180.52294  1090.26147   1713.40    <.0001
+                         Error                  11     6.99946     0.63631                    
+                         Corrected Total        13  2187.52240                                
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            11.11566         0.74324   142.32617    223.67    <.0001
+                     T                     1.11730         0.22795    15.28676     24.02    0.0005
+                     TSQ                   0.12958         0.01478    48.89611     76.84    <.0001
+
+                                       Bounds on condition number: 18.578, 74.312
+
+
+                                               Forward Selection: Step 3
+                                Variable DT Entered: R-Square = 0.9972 and C(p) = 7.0867
+
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3  2181.47569  727.15856   1202.57    <.0001
+                          Error                  10     6.04671    0.60467                    
+                          Corrected Total        13  2187.52240                               
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            11.34029         0.74630   139.61884    230.90    <.0001
+                     T                     1.07584         0.22465    13.86732     22.93    0.0007
+                     TSQ                   0.12022         0.01622    33.19840     54.90    <.0001
+                     DT                    0.13906         0.11078     0.95274      1.58    0.2379
+
+                                       Bounds on condition number: 23.553, 155.11
+
+
+                                               Forward Selection: Step 4
+                                Variable D Entered: R-Square = 0.9981 and C(p) = 5.0000
+
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   4  2183.36395  545.84099   1181.35    <.0001
+                          Error                   9     4.15845    0.46205                    
+                          Corrected Total        13  2187.52240                               
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            10.23214         0.85210    66.62520    144.19    <.0001
+                     T                     1.86905         0.43877     8.38401     18.15    0.0021
+                     TSQ                   0.01815         0.05244     0.05537      0.12    0.7372
+                     D                   -11.56268         5.71969     1.88826      4.09    0.0739
+                     DT                    1.65548         0.75635     2.21356      4.79    0.0564
+
+                                        Bounds on condition number: 559, 4894.5
+
+
+                                    All variables have been entered into the model.
+
+
+                                              Summary of Forward Selection                                       
+
+           Step  Variable Entered  Number Vars In  Partial R-Square  Model R-Square      C(p)   F Value    Pr > F
+       --------  ----------------  --------------  ----------------  --------------  --------  --------  --------
+              1  TSQ                            1            0.9898          0.9898   38.2333   1165.87    <.0001
+              2  T                              2            0.0070          0.9968    7.1487     24.02    0.0005
+              3  DT                             3            0.0004          0.9972    7.0867      1.58    0.2379
+              4  D                              4            0.0009          0.9981    5.0000      4.09    0.0739
+
+
+                                                  Automatic Selection             06:06 Tuesday, December 15, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL4                                                      
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                              Backward Elimination: Step 0
+                               All Variables Entered: R-Square = 0.9981 and C(p) = 5.0000
+
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   4  2183.36395  545.84099   1181.35    <.0001
+                          Error                   9     4.15845    0.46205                    
+                          Corrected Total        13  2187.52240                               
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            10.23214         0.85210    66.62520    144.19    <.0001
+                     T                     1.86905         0.43877     8.38401     18.15    0.0021
+                     TSQ                   0.01815         0.05244     0.05537      0.12    0.7372
+                     D                   -11.56268         5.71969     1.88826      4.09    0.0739
+                     DT                    1.65548         0.75635     2.21356      4.79    0.0564
+
+                                        Bounds on condition number: 559, 4894.5
+
+
+                                              Backward Elimination: Step 1
+                               Variable TSQ Removed: R-Square = 0.9981 and C(p) = 3.1198
+
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3  2183.30857  727.76952   1727.10    <.0001
+                          Error                  10     4.21383    0.42138                    
+                          Corrected Total        13  2187.52240                               
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            10.01429         0.54862   140.40029    333.19    <.0001
+                     T                     2.01429         0.12268   113.60571    269.60    <.0001
+                     D                   -13.46893         1.47721    35.03129     83.13    <.0001
+                     DT                    1.90964         0.17349    51.05430    121.16    <.0001
+
+                                        Bounds on condition number: 32.25, 175.5
+
+
+                          All variables left in the model are significant at the 0.1000 level.
+
+
+                                            Summary of Backward Elimination                                      
+
+           Step  Variable Removed  Number Vars In  Partial R-Square  Model R-Square      C(p)   F Value    Pr > F
+       --------  ----------------  --------------  ----------------  --------------  --------  --------  --------
+              1  TSQ                            3            0.0000          0.9981    3.1198      0.12    0.7372
+
+
+                                                  Automatic Selection             06:06 Tuesday, December 15, 2026     6
+
+                                                   The REG Procedure
+                                                     Model: MODEL5                                                      
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                          Maximum R-Square Improvement: Step 1
+                               Variable TSQ Entered: R-Square = 0.9898 and C(p) = 38.2333
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  2165.23618  2165.23618   1165.87    <.0001
+                         Error                  12    22.28622     1.85718                    
+                         Corrected Total        13  2187.52240                                
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            14.38579         0.55955  1227.55839    660.98    <.0001
+                     TSQ                   0.20006         0.00586  2165.23618   1165.87    <.0001
+
+                                            Bounds on condition number: 1, 1
+
+
+                                  The above model is the best 1-variable model found.
+
+
+                                          Maximum R-Square Improvement: Step 2
+                                Variable T Entered: R-Square = 0.9968 and C(p) = 7.1487
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   2  2180.52294  1090.26147   1713.40    <.0001
+                         Error                  11     6.99946     0.63631                    
+                         Corrected Total        13  2187.52240                                
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            11.11566         0.74324   142.32617    223.67    <.0001
+                     T                     1.11730         0.22795    15.28676     24.02    0.0005
+                     TSQ                   0.12958         0.01478    48.89611     76.84    <.0001
+
+                                       Bounds on condition number: 18.578, 74.312
+
+
+                                  The above model is the best 2-variable model found.
+
+
+                                          Maximum R-Square Improvement: Step 3
+                                Variable DT Entered: R-Square = 0.9972 and C(p) = 7.0867
+
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3  2181.47569  727.15856   1202.57    <.0001
+                          Error                  10     6.04671    0.60467                    
+                          Corrected Total        13  2187.52240                               
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            11.34029         0.74630   139.61884    230.90    <.0001
+                     T                     1.07584         0.22465    13.86732     22.93    0.0007
+                     TSQ                   0.12022         0.01622    33.19840     54.90    <.0001
+                     DT                    0.13906         0.11078     0.95274      1.58    0.2379
+
+                                       Bounds on condition number: 23.553, 155.11
+
+
+                                          Maximum R-Square Improvement: Step 4
+                            Variable TSQ Replaced by D: R-Square = 0.9981 and C(p) = 3.1198
+
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3  2183.30857  727.76952   1727.10    <.0001
+                          Error                  10     4.21383    0.42138                    
+                          Corrected Total        13  2187.52240                               
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            10.01429         0.54862   140.40029    333.19    <.0001
+                     T                     2.01429         0.12268   113.60571    269.60    <.0001
+                     D                   -13.46893         1.47721    35.03129     83.13    <.0001
+                     DT                    1.90964         0.17349    51.05430    121.16    <.0001
+
+                                        Bounds on condition number: 32.25, 175.5
+
+
+                                  The above model is the best 3-variable model found.
+
+
+                                          Maximum R-Square Improvement: Step 5
+                               Variable TSQ Entered: R-Square = 0.9981 and C(p) = 5.0000
+
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   4  2183.36395  545.84099   1181.35    <.0001
+                          Error                   9     4.15845    0.46205                    
+                          Corrected Total        13  2187.52240                               
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            10.23214         0.85210    66.62520    144.19    <.0001
+                     T                     1.86905         0.43877     8.38401     18.15    0.0021
+                     TSQ                   0.01815         0.05244     0.05537      0.12    0.7372
+                     D                   -11.56268         5.71969     1.88826      4.09    0.0739
+                     DT                    1.65548         0.75635     2.21356      4.79    0.0564
+
+                                        Bounds on condition number: 559, 4894.5
+
+
+                                  The above model is the best 4-variable model found.
+
+
+
+                                                  Automatic Selection             06:06 Tuesday, December 15, 2026     7
+
+                                                   The REG Procedure
+                                                     Model: MODEL6                                                      
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                          Minimum R-Square Improvement: Step 1
+                               Variable TSQ Entered: R-Square = 0.9898 and C(p) = 38.2333
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   1  2165.23618  2165.23618   1165.87    <.0001
+                         Error                  12    22.28622     1.85718                    
+                         Corrected Total        13  2187.52240                                
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            14.38579         0.55955  1227.55839    660.98    <.0001
+                     TSQ                   0.20006         0.00586  2165.23618   1165.87    <.0001
+
+                                            Bounds on condition number: 1, 1
+
+
+                                  The above model is the best 1-variable model found.
+
+
+                                          Minimum R-Square Improvement: Step 2
+                                Variable T Entered: R-Square = 0.9968 and C(p) = 7.1487
+
+
+                                                 Analysis of Variance                         
+
+                                                      Sum of       Mean
+                         Source                 DF     Squares      Square   F Value    Pr > F
+                         ---------------  --------  ----------  ----------  --------  --------
+                         Model                   2  2180.52294  1090.26147   1713.40    <.0001
+                         Error                  11     6.99946     0.63631                    
+                         Corrected Total        13  2187.52240                                
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            11.11566         0.74324   142.32617    223.67    <.0001
+                     T                     1.11730         0.22795    15.28676     24.02    0.0005
+                     TSQ                   0.12958         0.01478    48.89611     76.84    <.0001
+
+                                       Bounds on condition number: 18.578, 74.312
+
+
+                                  The above model is the best 2-variable model found.
+
+
+                                          Minimum R-Square Improvement: Step 3
+                                Variable DT Entered: R-Square = 0.9972 and C(p) = 7.0867
+
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3  2181.47569  727.15856   1202.57    <.0001
+                          Error                  10     6.04671    0.60467                    
+                          Corrected Total        13  2187.52240                               
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            11.34029         0.74630   139.61884    230.90    <.0001
+                     T                     1.07584         0.22465    13.86732     22.93    0.0007
+                     TSQ                   0.12022         0.01622    33.19840     54.90    <.0001
+                     DT                    0.13906         0.11078     0.95274      1.58    0.2379
+
+                                       Bounds on condition number: 23.553, 155.11
+
+
+                                          Minimum R-Square Improvement: Step 4
+                            Variable TSQ Replaced by D: R-Square = 0.9981 and C(p) = 3.1198
+
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3  2183.30857  727.76952   1727.10    <.0001
+                          Error                  10     4.21383    0.42138                    
+                          Corrected Total        13  2187.52240                               
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            10.01429         0.54862   140.40029    333.19    <.0001
+                     T                     2.01429         0.12268   113.60571    269.60    <.0001
+                     D                   -13.46893         1.47721    35.03129     83.13    <.0001
+                     DT                    1.90964         0.17349    51.05430    121.16    <.0001
+
+                                        Bounds on condition number: 32.25, 175.5
+
+
+                                  The above model is the best 3-variable model found.
+
+
+                                          Minimum R-Square Improvement: Step 5
+                               Variable TSQ Entered: R-Square = 0.9981 and C(p) = 5.0000
+
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   4  2183.36395  545.84099   1181.35    <.0001
+                          Error                   9     4.15845    0.46205                    
+                          Corrected Total        13  2187.52240                               
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept            10.23214         0.85210    66.62520    144.19    <.0001
+                     T                     1.86905         0.43877     8.38401     18.15    0.0021
+                     TSQ                   0.01815         0.05244     0.05537      0.12    0.7372
+                     D                   -11.56268         5.71969     1.88826      4.09    0.0739
+                     DT                    1.65548         0.75635     2.21356      4.79    0.0564
+
+                                        Bounds on condition number: 559, 4894.5
+
+
+                                  The above model is the best 4-variable model found.
+
+
+
+                                                  Automatic Selection             06:06 Tuesday, December 15, 2026     8
+
+                                                   The REG Procedure
+                                                     Model: MODEL7                                                      
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        14
+                                         Number of Observations Used        14
+
+                                                 C(p) Selection Method                        
+
+                         Model Index  Number in Model       C(p)  R-Square  Variables in Model
+                         -----------  ---------------  ---------  --------  ------------------
+                                   1                3     3.1198    0.9981  T D DT            
+                                   2                4     5.0000    0.9981  T TSQ D DT        
+                                   3                3     7.0867    0.9972  T TSQ DT          
+                                   4                2     7.1487    0.9968  T TSQ             
+                                   5                3     7.7907    0.9971  T TSQ D           
+                                   6                3    21.1452    0.9943  TSQ D DT          
+                                   7                2    29.7130    0.9920  TSQ D             
+                                   8                2    35.0993    0.9909  TSQ DT            
+                                   9                1    38.2333    0.9898  TSQ               
+                                  10                2    76.9369    0.9821  T DT              
+                                  11                1   110.9729    0.9744  T                 
+                                  12                2   111.6149    0.9747  T D               
+                                  13                2   246.9929    0.9461  D DT              
+                                  14                1   462.6679    0.9002  DT                
+                                  15                1  1178.0558    0.7491  D                 
+
