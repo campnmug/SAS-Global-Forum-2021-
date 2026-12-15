@@ -1,0 +1,13 @@
+                         Verify you entered the data correctly by matching proc means results.                         1
+                                                                                  06:06 Tuesday, December 15, 2026
+                      The correct mean of Y is 28.8900 and the standard deviation of Y is 12.9719
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : Y
+
+                                                      Mean         Std Dev
+                                              ----------------------------
+                                                   28.8900         12.9719
+                                              ----------------------------
+
